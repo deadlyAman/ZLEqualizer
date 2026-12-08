@@ -20,7 +20,7 @@
 namespace zlupdate {
     inline constexpr int kForkBuild = ZL_FORK_BUILD;
 
-    inline const char* const kRepo = "DeadlyGoonman/ZLEqualizer";
+    inline const char* const kRepo = "deadlyAman/ZLEqualizer";
     inline const char* const kBundleName = "ZL Equalizer 2.vst3";
     inline const char* const kBundleBinary = "ZL Equalizer 2.vst3/Contents/x86_64-win/ZL Equalizer 2.vst3";
 
